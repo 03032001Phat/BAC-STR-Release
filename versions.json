@@ -7,6 +7,29 @@
   },
   "Releases": [
     {
+      "Version": "1.3.0",
+      "Date": "2026-12-29",
+      "Revit": [
+        "2025",
+        "2026"
+      ],
+      "Notes": [
+        "DimBeam: dim được dầm xiên (bề rộng, góc so với trục, hai đầu dầm tới trục)",
+        "DimColumn: dim được vách xiên và cột xoay",
+        "ColorBy (mới): tô màu cấu kiện trong view theo tham số, tạo view filter và chú thích màu",
+        "BatchExport: nhắc Sync/Save trước khi xuất, phần trăm tiến độ, nút Open Folder khi xong, sửa nút tròn không sáng khi mở lại",
+        "AutoFloor: khép được ô sàn ở cạnh không có dầm"
+      ],
+      "Commit": "bb64ab0c33cdf22e08ec498adec1ffe9afb89cd6",
+      "Key": "-----BEGIN ENCRYPTED PRIVATE KEY-----\nMIIHdjBgBgkqhkiG9w0BBQ0wUzAyBgkqhkiG9w0BBQwwJQQQAbapfZKLwiiLY9k6\nc8ai7QIDCSfAMAwGCCqGSIb3DQIJBQAwHQYJYIZIAWUDBAEqBBDos7omwYiO8f2S\np\u002B1scLl2BIIHEGwzinFwCb2nMnjb5Ebwjq53T83Lm9ylckUbbDzn7RTVp5Zx10mM\n9r3DkNkHx2vE\u002BLhsXSZvnLsPMWj2XDS1tv14WzApuAO4d9KQGkp2dq19Ls6JbGJr\nrIGxGrV0ZIn5kPnERyvy9dbDPXFMw\u002B6CF8ZSQ4j1Jl7qc96zdWJLbzItQSlS4w/s\n27VJ3pnFCbz\u002B63yEoZR2jrgk69XABmU5vg8lF5mTeZlSALoNhH5jCkQ22ow2oK6w\nqPrW3IO1FXis/YjCR6plEOzuQa600UZ97DB7t6eylzO\u002Bmoqii463Yz8PwP6e3mcd\nd7kPqvladf3tUoUj/QnivaJsZ0ZZtVfmvB24bU2mc4NtaMx4a3eFxYaNrQsi7YYx\nDmeoJYcGPrQeZyH6cafO\u002BTYxrr\u002BMorZLLmLZIZE1Iqfff7rDoriM\u002BNgnCHJl4B7O\nOqGM05jSD\u002BizLJAWoiaxqN0wIX6ymASPHfZDYyAZnygsQYwyRfAjIgzsT6Rktphd\nA2CRaHVIJulW/E/QztnVOhQbN70Rd5IfoIVfyD\u002BGUXTMst84UdollmvX1O7Z5XsK\nPaAxuvZVArFqbqc9RLPjQu6VkW194GytG6oHZ\u002BUT/djrgyaUefUN\u002BPeQ9hCWXQOB\nICMhZUcXoksld4TmjmMONjmm5cHu3LF1zBIZigEQqMYcNlMMBaBaWKm0\u002BRVtrBL2\nSLI\u002BbdJxGoSU0gjxe1/MFlhzFku/t4cd4VUHgZeiQzGDD1zuq9sJc/yPZuDvnukE\nUL2n6v2vWN/N7isAhBdLwxqzU95oq/ateZl4BonevadOCj9cGoflwKgACIrW5lxv\nf3XIS5oZPQUXLpE29MnTUmmnNyque0hZ\u002B/GekHfxeE6IGp4dQasH1k5DT9C17k9G\n\u002BbTM1OM2QTMtThU2FLcqtTijeGnFtw0jgFk5cux\u002BgS055kvqXWa/dk0qtuS6Tcb3\npi1ihw6s9kRl\u002BFjc/IW7OJ\u002BQyDBlLoGVX2V3RfnkXJuKlDfCKWotZd0E6LhsQfPy\n8PHNvuK49J9OGt3c2Mokd4katxdbGP1pj1ftUg/hGJV/dqqJiYy5z\u002BKunj8gPgua\n8/QcPNqjxOc4KUxg\u002BAkSrm8xGqdsqzVyIKjjdOatRC7krhCkARnwT1ySQpB01K\u002BL\neekt3ht6/1rtYWHaWtrA2kgLlG0pq4L/eAZqnlsUU0QpCsOpMNH36yqIVN5qSmoA\n/O8jWXMx\u002Byela0zLmPDWwks\u002BkzcYcImYmTS0S7hGpufB\u002BG97yXrJ5PKtg46cRi8e\n1n/Kv/sC4T1CEE1HpbRwpTXdgJse0k8NF/5UkV/HPz5PYyavWUX7lt1QgvysvtcY\nvHTXGqnJ/l/RJ3QNR6EIlVk5DGl\u002BP8tzU5oUvrLlPa8MUhMOga6Ss/4pDTU3x0Wv\n/5FbsOgMCDmjxCobbzirhE6IgSab/zRnaTQpYL2TAw3McJM6bRaDaxBbgNiKDl\u002B3\n5N9A4qbQbAbMGpxC3IWqquJEXKQsSVcJkjNAyd\u002BmaJEfBWlTmWmP3vZ0wfV8XRw1\nf4gkP0fsF1AyXvmmTLAOgs4C\u002B1V0pFSh3VZtszMw16kcNYgBLN3vebXQLQlCee9k\nDBXH3S5PzraNwwtTlDi8pAdGkbDhuRviXNZkbCVUAxRM6Qhbz\u002BHV2Q6pc96RWRJm\nirmgQm9vNgBKemrEuW3DhgYWLHwUeJkLBlH5S2dE0i0rJJ2XRLZ6Y07d1GGqcTJ2\nd\u002BgKV3jKMSLoyIP2t2ou2IYXw4LRzZvG1dg0e269IfFJ12QiRWoSlF6VMz0AIRjL\nhWgQtWTL76Ajw4oANyAVpu8dC3SohQ9DHSibKsn1xYj3l92yGBbdlcqwsTbSLX2J\npHpfFSLsyHnrGGMuWypIHjjHMFYaWtLFP1kIhJD9DiZzTUBoiFfSex16ArbdIy9u\nGfbLo1WRJR8xcSbUJMzix8CNt\u002BPEycMDzbN3siIk9cJ/Ptwid7LO1TRR0l9NO4pl\nIckTCjSu5uHXJBpyaqbgmrnyby2blo/ad\u002BK/ho4fTh3kh1eJN/tLSyEF/GQbCfEH\nY3xq6v7YvVuHOg0nxuQJQnktq0fF/wnCx5KY8FxuTzQcm\u002BLWbH0YYuj9ZP2l8Abc\n8Nto6bURCJog6hE8N6SQH2skhri8/WPN6kMsa3oSGGZ5HepQZUzwTVKXb2ihfokv\nCH8S1PSULKZKPj2yBg/2sq985WZ9by62KBFYfZLo7Diu/4ixPQah7gq774qMQEEP\nq5Ednu/3azOXVJ98a\u002BOghmrxfDfq8C2aVXzgsWtzPivEByDSMsenJ7c/E\u002BdawGdE\naTGEELOBUMw26\u002BtZP0Lceb2hc1ykVPXBFfVdz8p7X37m7LyIBk1FDguKYFFCT9OH\ncpT5uiVq5qiwW9EQ7hE5MTT2HnWYjytOHvps33\u002BEra5OxocD3yflGJM5\n-----END ENCRYPTED PRIVATE KEY-----",
+      "Package": {
+        "Version": "1.3.0",
+        "File": "BAC-STR-1.3.0.bin",
+        "Size": 9978682,
+        "Sha256": "AA0C9C01CEA61A00667945C63F43E469FF2B6F95B0304B2674A5AA18A268D261"
+      }
+    },
+    {
       "Version": "1.2.0",
       "Date": "2026-12-28",
       "Revit": [
